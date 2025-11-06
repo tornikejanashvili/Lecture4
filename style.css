@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: "Outfit", sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #d5e1ef;
+  font-family: outfit, sans-serif;
+}
+.mmaindiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 70px;
+}
+
+.div1 {
+  width: 320px;
+  height: 497px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0px 25px 25px rgba(0, 0, 0, 0.045);
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-top: 18px;
+}
+
+.div2 {
+  width: 288px;
+  height: 286px;
+  background-color: #3685ff;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  font-size: 22px;
+  font-weight: 700;
+  font-style: bold;
+  line-height: 100%;
+  margin: 1px;
+  letter-spacing: 0px;
+  color: #1f314f;
+  text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.25);
+  -webkit-text-stroke: 1px black;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 14px;
+  font-weight: 400;
+  font-style: regular;
+  line-height: 100%;
+  margin-top: 16px;
+  letter-spacing: 0.19px;
+  margin: 1px;
+  color: #7d889e;
+  text-align: center;
+}
+
+.textdiv {
+  width: 287px;
+  height: 191px;
+  justify-content: center;
+  align-items: center;
+  display: block;
+  padding-left: 32px;
+  padding-right: 32px;
+  padding-top: 24px;
+  padding-bottom: 40px;
+}
